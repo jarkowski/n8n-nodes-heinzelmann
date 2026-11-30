@@ -2,7 +2,7 @@
 
 This is an n8n community node. It lets you use [FCS Heinzelmann Service.Desk](https://www.fair-computer.de/produkte/heinzelmann_servicedesk/) in your n8n workflows.
 
-This is an experimental first look release. Expect bugs.
+This is an experimental first look release.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
